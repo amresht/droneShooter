@@ -1,0 +1,23 @@
+{
+  "screen_dimensions": {
+    "width": 900,
+    "height": 650
+  },
+  "frame_rate": 60,
+  "colors": {
+    "black": [0, 0, 0],
+    "white": [255, 255, 255],
+    "cyan": [0, 255, 255],
+    "red": [255, 60, 60],
+    "green": [60, 255, 120],
+    "yellow": [255, 220, 60],
+    "orange": [255, 150, 30],
+    "purple": [180, 80, 255],
+    "dark_blue": [6, 10, 28],
+    "neon_blue": [40, 130, 255],
+    "neon_pink": [255, 40, 160],
+    "gold": [255, 200, 50],
+    "ground_color": [35, 45, 30],
+    "ground_dark": [20, 28, 18]
+  }
+}
